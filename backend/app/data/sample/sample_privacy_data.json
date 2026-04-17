@@ -1,0 +1,802 @@
+[
+  {
+    "age": 47,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Jaipur",
+    "outcome": "Recovered",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 51,
+    "gender": "M",
+    "condition": "Cancer",
+    "city": "Mumbai",
+    "outcome": "Ongoing",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 52,
+    "gender": "M",
+    "condition": "Diabetes",
+    "city": "Delhi",
+    "outcome": "Ongoing",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 54,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Jaipur",
+    "outcome": "Fatal",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 52,
+    "gender": "F",
+    "condition": "Cancer",
+    "city": "Mumbai",
+    "outcome": "Recovered",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 59,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Mumbai",
+    "outcome": "Ongoing",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 20,
+    "gender": "F",
+    "condition": "Cardiac",
+    "city": "Delhi",
+    "outcome": "Ongoing",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 84,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Chennai",
+    "outcome": "Disabled",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 29,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Pune",
+    "outcome": "Fatal",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 31,
+    "gender": "M",
+    "condition": "COPD",
+    "city": "Pune",
+    "outcome": "Disabled",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 69,
+    "gender": "M",
+    "condition": "Cancer",
+    "city": "Mumbai",
+    "outcome": "Fatal",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 59,
+    "gender": "M",
+    "condition": "Cancer",
+    "city": "Delhi",
+    "outcome": "Disabled",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 24,
+    "gender": "M",
+    "condition": "Cardiac",
+    "city": "Hyderabad",
+    "outcome": "Disabled",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 24,
+    "gender": "M",
+    "condition": "COPD",
+    "city": "Chennai",
+    "outcome": "Fatal",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 80,
+    "gender": "M",
+    "condition": "Diabetes",
+    "city": "Kolkata",
+    "outcome": "Ongoing",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 19,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Kolkata",
+    "outcome": "Recovered",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 33,
+    "gender": "M",
+    "condition": "Cancer",
+    "city": "Bangalore",
+    "outcome": "Fatal",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 79,
+    "gender": "F",
+    "condition": "Hypertension",
+    "city": "Jaipur",
+    "outcome": "Ongoing",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 42,
+    "gender": "M",
+    "condition": "Diabetes",
+    "city": "Bangalore",
+    "outcome": "Disabled",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 82,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Bangalore",
+    "outcome": "Fatal",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 80,
+    "gender": "M",
+    "condition": "Cancer",
+    "city": "Jaipur",
+    "outcome": "Fatal",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 66,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Kolkata",
+    "outcome": "Ongoing",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 67,
+    "gender": "M",
+    "condition": "Cancer",
+    "city": "Delhi",
+    "outcome": "Fatal",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 66,
+    "gender": "F",
+    "condition": "Hypertension",
+    "city": "Jaipur",
+    "outcome": "Recovered",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 82,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Jaipur",
+    "outcome": "Recovered",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 76,
+    "gender": "M",
+    "condition": "Hypertension",
+    "city": "Pune",
+    "outcome": "Ongoing",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 78,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Pune",
+    "outcome": "Recovered",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 66,
+    "gender": "F",
+    "condition": "Cancer",
+    "city": "Delhi",
+    "outcome": "Recovered",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 54,
+    "gender": "M",
+    "condition": "Diabetes",
+    "city": "Pune",
+    "outcome": "Recovered",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 74,
+    "gender": "M",
+    "condition": "COPD",
+    "city": "Delhi",
+    "outcome": "Recovered",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 25,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Hyderabad",
+    "outcome": "Disabled",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 49,
+    "gender": "F",
+    "condition": "Cardiac",
+    "city": "Chennai",
+    "outcome": "Ongoing",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 28,
+    "gender": "F",
+    "condition": "Cardiac",
+    "city": "Kolkata",
+    "outcome": "Disabled",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 36,
+    "gender": "M",
+    "condition": "Cancer",
+    "city": "Bangalore",
+    "outcome": "Disabled",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 19,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Chennai",
+    "outcome": "Recovered",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 62,
+    "gender": "F",
+    "condition": "Cancer",
+    "city": "Bangalore",
+    "outcome": "Disabled",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 43,
+    "gender": "F",
+    "condition": "Cancer",
+    "city": "Mumbai",
+    "outcome": "Ongoing",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 63,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Delhi",
+    "outcome": "Disabled",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 19,
+    "gender": "M",
+    "condition": "Cardiac",
+    "city": "Jaipur",
+    "outcome": "Fatal",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 63,
+    "gender": "M",
+    "condition": "Hypertension",
+    "city": "Bangalore",
+    "outcome": "Ongoing",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 23,
+    "gender": "F",
+    "condition": "Cancer",
+    "city": "Delhi",
+    "outcome": "Fatal",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 29,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Pune",
+    "outcome": "Ongoing",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 34,
+    "gender": "F",
+    "condition": "Cardiac",
+    "city": "Bangalore",
+    "outcome": "Ongoing",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 79,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Mumbai",
+    "outcome": "Disabled",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 36,
+    "gender": "M",
+    "condition": "Cancer",
+    "city": "Hyderabad",
+    "outcome": "Recovered",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 19,
+    "gender": "F",
+    "condition": "Cardiac",
+    "city": "Mumbai",
+    "outcome": "Disabled",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 51,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Mumbai",
+    "outcome": "Ongoing",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 21,
+    "gender": "F",
+    "condition": "Cardiac",
+    "city": "Kolkata",
+    "outcome": "Recovered",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 56,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Chennai",
+    "outcome": "Recovered",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 56,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Mumbai",
+    "outcome": "Ongoing",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 35,
+    "gender": "F",
+    "condition": "Cancer",
+    "city": "Hyderabad",
+    "outcome": "Disabled",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 37,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Jaipur",
+    "outcome": "Disabled",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 22,
+    "gender": "F",
+    "condition": "Hypertension",
+    "city": "Jaipur",
+    "outcome": "Disabled",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 64,
+    "gender": "M",
+    "condition": "COPD",
+    "city": "Hyderabad",
+    "outcome": "Recovered",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 53,
+    "gender": "M",
+    "condition": "Diabetes",
+    "city": "Jaipur",
+    "outcome": "Recovered",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 20,
+    "gender": "M",
+    "condition": "COPD",
+    "city": "Kolkata",
+    "outcome": "Ongoing",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 44,
+    "gender": "M",
+    "condition": "Cardiac",
+    "city": "Kolkata",
+    "outcome": "Ongoing",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 60,
+    "gender": "M",
+    "condition": "Cardiac",
+    "city": "Delhi",
+    "outcome": "Fatal",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 34,
+    "gender": "F",
+    "condition": "Hypertension",
+    "city": "Mumbai",
+    "outcome": "Recovered",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 19,
+    "gender": "F",
+    "condition": "Hypertension",
+    "city": "Hyderabad",
+    "outcome": "Recovered",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 51,
+    "gender": "M",
+    "condition": "Hypertension",
+    "city": "Pune",
+    "outcome": "Recovered",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 78,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Mumbai",
+    "outcome": "Disabled",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 46,
+    "gender": "M",
+    "condition": "Cardiac",
+    "city": "Bangalore",
+    "outcome": "Disabled",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 25,
+    "gender": "F",
+    "condition": "Cancer",
+    "city": "Pune",
+    "outcome": "Recovered",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 74,
+    "gender": "M",
+    "condition": "Diabetes",
+    "city": "Hyderabad",
+    "outcome": "Ongoing",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 34,
+    "gender": "F",
+    "condition": "Cardiac",
+    "city": "Hyderabad",
+    "outcome": "Disabled",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 85,
+    "gender": "F",
+    "condition": "Cancer",
+    "city": "Pune",
+    "outcome": "Recovered",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 45,
+    "gender": "F",
+    "condition": "Cancer",
+    "city": "Kolkata",
+    "outcome": "Disabled",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 76,
+    "gender": "F",
+    "condition": "Cancer",
+    "city": "Mumbai",
+    "outcome": "Fatal",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 58,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Chennai",
+    "outcome": "Disabled",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 29,
+    "gender": "M",
+    "condition": "Diabetes",
+    "city": "Pune",
+    "outcome": "Recovered",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 34,
+    "gender": "M",
+    "condition": "Cardiac",
+    "city": "Hyderabad",
+    "outcome": "Recovered",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 63,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Bangalore",
+    "outcome": "Fatal",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 31,
+    "gender": "M",
+    "condition": "Hypertension",
+    "city": "Jaipur",
+    "outcome": "Ongoing",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 62,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Bangalore",
+    "outcome": "Ongoing",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 21,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Chennai",
+    "outcome": "Fatal",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 61,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Chennai",
+    "outcome": "Ongoing",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 69,
+    "gender": "M",
+    "condition": "Hypertension",
+    "city": "Delhi",
+    "outcome": "Recovered",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 45,
+    "gender": "F",
+    "condition": "Cancer",
+    "city": "Jaipur",
+    "outcome": "Fatal",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 65,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Mumbai",
+    "outcome": "Recovered",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 38,
+    "gender": "M",
+    "condition": "Diabetes",
+    "city": "Bangalore",
+    "outcome": "Disabled",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 80,
+    "gender": "F",
+    "condition": "Cancer",
+    "city": "Bangalore",
+    "outcome": "Ongoing",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 32,
+    "gender": "F",
+    "condition": "Cancer",
+    "city": "Mumbai",
+    "outcome": "Fatal",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 80,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Kolkata",
+    "outcome": "Disabled",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 25,
+    "gender": "M",
+    "condition": "Hypertension",
+    "city": "Bangalore",
+    "outcome": "Ongoing",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 50,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Mumbai",
+    "outcome": "Recovered",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 73,
+    "gender": "M",
+    "condition": "Hypertension",
+    "city": "Pune",
+    "outcome": "Ongoing",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 63,
+    "gender": "M",
+    "condition": "Cancer",
+    "city": "Delhi",
+    "outcome": "Disabled",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 76,
+    "gender": "M",
+    "condition": "COPD",
+    "city": "Pune",
+    "outcome": "Disabled",
+    "drug_name": "Favipiravir-400"
+  },
+  {
+    "age": 55,
+    "gender": "M",
+    "condition": "Cancer",
+    "city": "Delhi",
+    "outcome": "Fatal",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 76,
+    "gender": "F",
+    "condition": "Diabetes",
+    "city": "Pune",
+    "outcome": "Recovered",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 73,
+    "gender": "F",
+    "condition": "Cardiac",
+    "city": "Mumbai",
+    "outcome": "Disabled",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 61,
+    "gender": "M",
+    "condition": "COPD",
+    "city": "Chennai",
+    "outcome": "Recovered",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 32,
+    "gender": "M",
+    "condition": "COPD",
+    "city": "Hyderabad",
+    "outcome": "Ongoing",
+    "drug_name": "Molnupiravir-400"
+  },
+  {
+    "age": 31,
+    "gender": "M",
+    "condition": "COPD",
+    "city": "Kolkata",
+    "outcome": "Ongoing",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 37,
+    "gender": "M",
+    "condition": "Hypertension",
+    "city": "Jaipur",
+    "outcome": "Disabled",
+    "drug_name": "Tocilizumab-400mg"
+  },
+  {
+    "age": 75,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Chennai",
+    "outcome": "Disabled",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 78,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Bangalore",
+    "outcome": "Recovered",
+    "drug_name": "Baricitinib-2mg"
+  },
+  {
+    "age": 82,
+    "gender": "M",
+    "condition": "COPD",
+    "city": "Jaipur",
+    "outcome": "Disabled",
+    "drug_name": "Remdesivir-200"
+  },
+  {
+    "age": 25,
+    "gender": "F",
+    "condition": "COPD",
+    "city": "Mumbai",
+    "outcome": "Recovered",
+    "drug_name": "Tocilizumab-400mg"
+  }
+]

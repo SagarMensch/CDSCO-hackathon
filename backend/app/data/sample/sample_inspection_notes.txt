@@ -1,0 +1,27 @@
+Site Inspection Notes — BioVista Therapeutics Manufacturing Facility
+Date: 10 February 2024
+Inspector: Dr. M. Venkatesh
+
+Observation 1: Documentation
+The batch record for Batch No. BN-2024-0142 (Molnupiravir 200mg capsules) was found to have unsigned entries in the in-process control section. Specifically, the weight variation check at 2 hours was not signed by the QA person. This is a deviation from SOP-QC-042 Rev 3.
+
+Observation 2: Equipment
+HPLC instrument QC-HPLC-008 was found to be past its calibration due date (calibration due: 15 Jan 2024, current date: 10 Feb 2024). 12 batches were tested using this instrument during the out-of-calibration period. This is a non-compliance with Schedule M Rule 14.
+
+Observation 3: Facility
+The HVAC system in the Granulation Area (Room GR-03) showed differential pressure of 8 Pa between classified and non-classified areas, which is below the minimum requirement of 15 Pa as per SOP-FAC-011. Environmental monitoring data for the past month showed no OOS results.
+
+Observation 4: Production
+It was observed that the dispensing of Active Pharmaceutical Ingredient (Molnupiravir API) was done without the second person verification as required by SOP-PROD-008. The batch release was subsequently put on hold pending review.
+
+Observation 5: Quality Control
+Out of Specification (OOS) investigation report OOS-2024-0023 for related substances in Batch BN-2024-0138 was closed without root cause identification. The CAPA implemented (re-training of analyst) does not address the potential equipment cause identified during Phase I investigation.
+
+Observation 6: Storage
+Cold storage unit CS-02 containing stability samples was found to have a temperature excursion of 2.8°C recorded on 28 Jan 2024 (specified range: 2-8°C). The deviation was not reported to QA within the 24-hour window as per SOP-WH-003.
+
+Observation 7: Personnel
+Three newly joined production operators were found working in the Compression Area without completing the mandatory GMP training module. Training records for these operators showed enrollment dates after their assignment to production duties.
+
+Observation 8: General
+The site has implemented a new electronic batch record system (eBRS) as of 01 Jan 2024. The system validation report was reviewed and found to be satisfactory. However, the data integrity audit trail for the eBRS was not enabled for the first 15 days of operation.

@@ -1,0 +1,73 @@
+These are categorized by the primary modules and pain points they address:
+Category 1: Document Ingestion, OCR & Volume Handling (The Volume Problem)
+Validates the system's ability to handle massive, unstructured, and noisy files.
+Large File Upload: Upload a 800-page New Drug Application (NDA) PDF; verify the system ingests, parses, and queues it without timing out
+.
+SROIE Benchmark OCR Test: Upload a highly skewed, low-quality scanned clinical trial document; verify Character Error Rate (CER) is minimal and text is accurately extracted
+.
+Format Support: Upload documents in PDF, DOCX, XLSX, and XML (eCTD) formats; verify the File Type Router correctly parses each
+.
+Hierarchical Chunking: Verify the AI splits a 500-page PDF at natural paragraph and heading boundaries (target 512 tokens) without splitting mid-sentence or mid-table
+.
+Table Extraction: Upload an SAE report with nested tables; verify pdfplumber accurately extracts the structured data without loss of rows/columns
+.
+Multi-Language Detection: Upload a document containing mixed English and Hindi text; verify the system detects Hindi sections and routes them appropriately
+.
+Concurrency Load Test: Have 10 simulated users upload 200-page PDFs simultaneously; verify Celery/Redis task queues process them asynchronously without GPU Out-of-Memory (OOM) crashes
+.
+Cold Storage Validation: Verify the raw, unencrypted uploaded document is immediately stored in the air-gapped MinIO cold tier
+.
+Category 2: Data Anonymisation & Privacy (The Privacy Problem)
+Validates DPDP Act 2023, NDHM, and ICMR compliance. 9. Direct Identifier Detection (Regex): Upload a document with Aadhaar numbers and phone numbers; verify the rule-based engine detects and flags 100% of them
+. 10. Indirect Identifier Detection (NER): Upload a clinical narrative with patient names, hospital names, and specific locations; verify the spaCy NER model detects them contextually
+. 11. Pseudonymisation Consistency: Upload two different documents containing the name "Rahul Sharma"; verify both documents replace the name with the exact same secure token (e.g., "Patient_001") for linkage
+. 12. Irreversible Generalisation: Upload a document with "Age: 35, Location: Delhi"; verify it is generalized to "Age: 30-40, Location: North India"
+. 13. k-Anonymity Enforcement: Submit a dataset where a demographic combination (e.g., 35-year-old male with rare disease) has fewer than 5 instances (k<5); verify the system rejects or further generalizes it
+. 14. l-Diversity Check: Verify that anonymised groups contain diverse sensitive attributes (e.g., at least 3 different diseases in a demographic group) to prevent inference attacks
+. 15. t-Closeness Check: Verify that the distribution of sensitive data in anonymised groups closely matches the overall dataset distribution
+. 16. LLM Privacy Sandbox: Attempt to pass unanonymised raw text containing PHI to the LLaMA 3.1 LLM; verify the system blocks it (Zero LLM Leakage rule)
+. 17. Anonymised DB Storage: Verify that only the scrubbed, safe data is written to PostgreSQL and Qdrant vector databases
+.
+Category 3: Completeness Assessment (The Data Quality Problem)
+Validates CDSCO regulatory checklist enforcement. 18. Form 44 Validation: Submit an NDA (Form 44); verify the AI cross-checks the document against all 238 required Schedule Y fields
+. 19. Form CT-04 Validation: Submit a Clinical Trial Application (CT-04); verify the AI switches to the 147-field checklist dynamically
+. 20. Missing Field Detection: Submit a SUGAM application missing the "Manufacturing Site Address"; verify the system flags it as "CRITICAL" missing data
+. 21. Semantic Consistency Cross-Check: Submit an application where the structured form says "Dosage: 50mg" but the attached PDF says "Dosage: 100mg"; verify the LLM flags the semantic contradiction
+. 22. Completeness Scoring: Submit an application with minor omissions; verify the system generates an accurate fractional completeness_score
+. 23. Officer Recommendation Generation: Submit a grossly incomplete application; verify the AI suggests "QUERY" or "REJECT" as the officer recommendation
+. 24. Dynamic Checklist Updating: Update a checklist template via the Admin profile; upload a new document and verify the AI applies the newly updated rules dynamically
+.
+Category 4: SAE Classification & Deduplication (The Decision Latency Problem)
+Validates the clinical safety monitoring engine. 25. Severity Classification: Upload an SAE narrative mentioning a patient was admitted to the ICU; verify the LLaMA 8B model classifies the outcome as HOSPITALIZATION
+. 26. Causality Classification: Upload a narrative where the doctor suspects the drug caused a rash; verify causality is classified as Probable or Possible
+. 27. MedDRA Extraction: Verify the system successfully extracts the MedDRA System Organ Class (SOC) and Preferred Term (PT) from unstructured narrative text
+. 28. Exact Duplicate SAE Detection: Submit an SAE report identical to an existing database entry (same drug, MedDRA term, onset week, reporter); verify the hashing algorithm instantly flags it as an exact duplicate
+. 29. Fuzzy Duplicate Detection: Submit an SAE report written with different wording but describing the same event; verify the Cross-Encoder similarity score is >0.92 and flags it for review
+. 30. Risk Signal Detection: Feed 10 SAEs of the same adverse event for the same drug; verify the Disproportionality Analysis triggers an alert (PRR > 2 and chi-square > 4)
+. 31. SAE Summarisation: Input a 12-page unstructured SAE narrative; verify the AI outputs a standardized, 4-line summary (Drug, Event, Severity, Outcome)
+. 32. High-Risk Prioritisation: Submit a "Death" SAE and a "Mild Rash" SAE simultaneously; verify the "Death" case is bumped to the top of the CDSCO_OFFICER dashboard queue
+.
+Category 5: Document Version Diffing (The Decision Latency Problem)
+Validates the system's ability to track application amendments. 33. Structural Text Diffing: Upload Version 1 and Version 2 of a clinical protocol with minor text additions; verify the Myers diff algorithm highlights insertions in green and deletions in red
+. 34. Semantic Diffing Detection: Upload Version 2 where a whole paragraph was rewritten but means the same thing; verify the cosine distance is < 0.15 and is NOT flagged as a substantive change
+. 35. Substantive Change Flagging: Upload Version 2 where a critical contraindication was added; verify the cosine distance is > 0.15 and flagged for officer attention
+. 36. LLM Change Summary: Verify the system generates an accurate natural language summary (e.g., "Section 4.2 was revised to include hepatic impairment")
+. 37. Diff Caching: Re-upload a document where only 1 out of 50 sections changed; verify the system only re-embeds the changed section (Incremental Processing)
+.
+Category 6: Hybrid RAG Q&A & Officer Dashboard
+Validates semantic search and user experience. 38. Semantic Question Answering: Query the dashboard: "Are there any serious cardiac events in NDA-2024?"; verify the Hybrid RAG engine returns the correct answer
+. 39. Retrieval Verification (Dense + Sparse): Query for a specific drug molecule; verify the Reciprocal Rank Fusion (RRF) algorithm correctly merges BM25 (keyword) and HNSW (semantic) results
+. 40. Citation Accuracy: Verify the LLM response includes specific page numbers and chunk citations matching the original uploaded document
+. 41. Low Confidence Handling: Query the AI with an unrelated/unanswerable question; verify it yields a confidence score < 0.75 and triggers a "Requires Human Verification" flag
+. 42. Streaming Responsiveness: Execute a complex RAG query; verify the text streams back to the frontend via Server-Sent Events (SSE) token-by-token for low user wait time
+. 43. Dashboard Real-Time Metrics: Verify the React/TS dashboard accurately displays pending review counts, SAE signal alerts, and incomplete document flags queried from the materialized PostgreSQL view
+.
+Category 7: Security, Access Control & Architecture Compliance
+Validates RBAC, Air-Gapping, and Logging. 44. Sponsor Row-Level Security (RLS): Log in as SPONSOR_A; verify PostgreSQL RLS prevents viewing documents/SAEs submitted by SPONSOR_B
+. 45. Investigator Access Limitation: Log in as INVESTIGATOR; verify the user can submit SAEs to the SAE portal but cannot access NDA submissions on the SUGAM portal side
+. 46. Officer Global Access: Log in as CDSCO_OFFICER; verify full read access to all anonymised documents and summaries
+. 47. Air-Gapped Operation Check: Disable external internet access on the host server; verify all pipelines (OCR, LLM inference, embedding) function perfectly with zero external API calls
+. 48. Tamper-Evident Audit Logging: Make an approval decision; verify the SQLite audit log writes the event and generates a valid SHA-256 hash chaining to the previous row (prev_hash)
+. 49. Simulated Audit Tampering: Manually alter a row in the audit_events database via SQL injection; verify the daily verification job detects the broken hash chain and triggers an alert
+. 50. API Gateway Rate Limiting: Fire 150 API requests within 60 seconds from a single user profile; verify the Nginx/FastAPI gateway returns a 429 Too Many Requests error to prevent abuse
+.

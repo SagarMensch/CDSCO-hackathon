@@ -1,0 +1,140 @@
+Here is a MASTER INSTRUCTIONS SET containing 65 rules for building a production-grade system, completely domain-agnostic. This comprehensive framework integrates clean code principles, robust system design, concurrency management, data privacy, and AI/ML system integration.
+I. Clean Code & Naming Conventions
+Use Intention-Revealing Names: Names should explicitly state what a variable, class, or function does. If a name requires a comment, it does not reveal its intent
+.
+Avoid Encodings: Do not encode type or scope information into names (e.g., avoid Hungarian notation or prefixing member variables)
+.
+Avoid Mental Mapping: Code should not force the reader to mentally translate names into known concepts
+.
+Pick One Word per Concept: Maintain a consistent lexicon. Do not use fetch, retrieve, and get for the same abstract concept across different classes
+.
+Separate Problem and Solution Domain Names: Use Computer Science terms (algorithms, patterns) for technical implementations, and use problem-domain terms for business logic
+.
+Vertical Formatting & Openness: Source files should be read like a newspaper article—high-level concepts at the top, details at the bottom. Separate distinct thoughts with vertical blank lines
+.
+II. Function & Method Design
+Keep Functions Small: The first rule of functions is that they should be small. The second rule is that they should be smaller than that
+.
+Do One Thing: A function should do one thing, do it well, and do it only
+.
+One Level of Abstraction per Function: The statements within a function must all be at the same level of abstraction. Code should read like a top-down narrative (The Step-down Rule)
+.
+Minimize Function Arguments: The ideal number of arguments is zero, followed by one, then two. Avoid three or more. Never pass boolean "flag" arguments
+.
+Have No Side Effects: Functions should not promise to do one thing but secretly do another (e.g., initializing a session within a password checker)
+.
+Command Query Separation: A function should either change the state of an object (Command) or return information about it (Query), but never both
+.
+Don't Repeat Yourself (DRY): Eliminate duplicated code, as it represents additional work, additional risk, and unnecessary complexity
+.
+III. Class Design & Object-Oriented Principles
+Measure Class Size by Responsibilities: Classes should be small, and their size should be measured by the number of responsibilities they handle, not just lines of code
+.
+Single Responsibility Principle (SRP): A class or module should have one, and only one, reason to change
+.
+Maintain High Cohesion: Classes should have a small number of instance variables, and each method should manipulate one or more of those variables
+.
+Data/Object Anti-Symmetry: Objects hide their data behind abstractions and expose functions. Data structures expose their data and have no meaningful functions
+.
+The Law of Demeter: A module should not know about the innards of the objects it manipulates. Avoid "train wreck" method chaining (e.g., a.getB().getC())
+.
+Open-Closed Principle (OCP): Classes should be open for extension but closed for modification. Incorporate new features by adding code, not altering existing code
+.
+Dependency Inversion Principle (DIP): Classes should depend upon abstractions (interfaces), not upon concrete details
+.
+IV. Error Handling
+Prefer Exceptions to Error Codes: Returning error codes clutters the caller's logic. Throwing exceptions separates error processing from the "happy path"
+.
+Extract Try/Catch Blocks: Error handling is "one thing." Extract the bodies of the try and catch blocks into separate functions
+.
+Start with Try-Catch-Finally: When writing code that could throw exceptions, start by defining the transaction scope with a try-catch-finally block
+.
+Provide Context with Exceptions: Create informative error messages detailing the failed operation and pass them along with your exceptions
+.
+Wrap Third-Party APIs: Define exception classes in terms of the caller's needs by wrapping third-party APIs to translate external errors into a common application exception type
+.
+The Special Case Pattern: Create a class or configure an object to handle a special case to prevent client code from dealing with exceptional behavior natively
+.
+Never Return Null: Returning null forces callers to create endless null checks. Return empty collections or Special Case objects instead
+.
+Never Pass Null: Forbid passing null by default to prevent accidental NullPointerExceptions
+.
+V. Testing & Quality Assurance
+The Three Laws of TDD: (1) Write no production code without a failing test. (2) Write only enough test to fail. (3) Write only enough code to pass
+.
+Keep Tests Clean: Test code must be maintained to the same standards of quality as production code. Dirty tests impede code flexibility
+.
+Domain-Specific Testing Language: Build a specialized API/utility set for your tests to make them succinct and expressive
+.
+One Assert per Test: Minimize the number of asserts per test, and ensure you are testing a single concept per test function
+.
+F.I.R.S.T. Principles: Tests must be Fast, Independent, Repeatable, Self-Validating, and Timely
+.
+Write Learning Tests: Instead of experimenting with third-party code in production, write "learning tests" to explore and verify your understanding of external APIs
+.
+VI. Boundaries & System Architecture
+Keep Boundaries Clean: Do not pass boundary interfaces (like raw Map objects) around the system. Encapsulate them inside application-specific classes
+.
+Use Adapters for Unknowns: When working with undefined external code, define the interface you wish you had, and bridge the gap later using the ADAPTER pattern
+.
+Separate Construction from Use: Modularize the startup process. The application logic should assume all objects have already been constructed and wired correctly
+.
+Dependency Injection (DI): Invert control by moving the responsibility for instantiating dependencies to an authoritative mechanism (like main or a container)
+.
+Cross-Cutting Concerns: Implement systemic behaviors (persistence, transactions, security) non-invasively using Aspect-Oriented Programming (AOP)
+.
+Postpone Decisions: Delay architectural decisions until the last possible moment to make choices based on the most recent and accurate information
+.
+The 4 Rules of Emergent Design: Good design naturally emerges if the system (1) Runs all tests, (2) Contains no duplication, (3) Expresses programmer intent, and (4) Minimizes classes and methods
+.
+VII. Concurrency & Multithreading
+SRP for Concurrency: Concurrency is complex enough to be a reason to change. Keep concurrency-related code strictly separated from other production code
+.
+Limit Scope of Data: Take data encapsulation to heart; severely limit the access of any data that may be shared across threads
+.
+Use Copies of Data: Avoid sharing objects. Copy objects and treat them as read-only, or merge results in a single thread later
+.
+Threads Should Be Independent: Partition data into independent subsets so each thread operates as if it were the only thread in the world
+.
+Know Execution Models: Learn and recognize fundamental concurrent algorithms like Producer-Consumer, Readers-Writers, and Dining Philosophers
+.
+Keep Synchronized Sections Small: Extending synchronization beyond the minimal critical section increases contention and degrades performance
+.
+Beware Multiple Synchronized Methods: Avoid using more than one synchronized method on a shared object to prevent subtle locking bugs
+.
+Treat Spurious Failures as Threading Issues: Never ignore sporadic system failures as "cosmic rays" or "one-offs." Investigate them as concurrency defects
+.
+Pluggable and Tunable Threading: Write concurrency-supporting code such that it can be run, tuned, and tested in several configurations and platforms
+.
+VIII. Data Integrity, Privacy, and Security
+Privacy by Design: Embed privacy proactively into system architecture. Ensure privacy is the default setting and ensure end-to-end security
+.
+Access Control & Logging: Resilient systems must log all access requests/approvals, generate secure authorization tokens, and regularly cross-verify access logs
+.
+Tamper-Evident Audit Trails: Use electronic data processing systems that maintain an unalterable audit trail recording who made a change, the previous entry, and the timestamp
+.
+Computer System Validation: Implement strict passwords, restrict access, and enforce independent checks for the entry of critical systemic data
+.
+Adhere to ALCOA: Institutionalize data management principles so that data is Attributable, Legible, Contemporaneous, Original, and Accurate
+.
+Two-Step Anonymisation: Use a multi-layered privacy pipeline. First, apply Pseudonymisation (tokenizing direct identifiers for linkage), followed by Irreversible Anonymisation (generalizing attributes) for safe processing
+.
+Ensure k-Anonymity: Ensure that attempts to link identifying information ambiguously map to at least k entities to prevent re-identification
+.
+Apply l-Diversity and t-Closeness: Advance beyond k-anonymity by guaranteeing that sensitive attributes within a group are diverse (l-diversity) and their distribution mirrors the overall dataset (t-closeness)
+.
+Secure Data Storage: Archive data in suitable environments utilizing encryption and verifiable backups (e.g., magnetic tape, electronic discs) to prevent loss or modification
+.
+IX. AI/ML Integration & Robustness
+Data Curation & Deduplication: Pre-process all model training and operational data by applying URL-level, document-level, and line-level deduplication. Use heuristics to filter low-quality, unsafe, or repetitive content
+.
+Retrieval-Augmented Generation (RAG): Reduce hallucination by augmenting LLM inputs. Use an information retrieval system (vector/BM25) to extract relevant factual documents and append them to the prompt before generation
+.
+Supervised Fine-Tuning (SFT) & RLHF: Constrain AI behavior using SFT for domain knowledge, followed by Reinforcement Learning from Human Feedback (RLHF) or Direct Preference Optimization (DPO) to align the model to specific safety/helpfulness guidelines
+.
+System-Level Safeguards (Prompt Guarding): Do not deploy LLMs in isolation. Use inference-time filters, input classifiers (Prompt Guards), and output evaluation classifiers (Llama Guard) to detect jailbreaks, prompt injections, and unsafe code generation
+.
+Mitigate Automation Bias (Human-in-the-Loop): In high-risk workflows, humans tend to blindly accept automated choices. Mitigate this by either having the AI supervise human responses or requiring explicit human override for critical AI decisions
+.
+Abstract the LLM Logic: Use programmatic frameworks (like DSPy) to separate the LLM selection, the vector database, and the prompt signature. This prevents the system from being tightly coupled to a single LLM vendor
+.

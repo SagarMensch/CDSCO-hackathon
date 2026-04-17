@@ -1,0 +1,32 @@
+CDSCO Subject Expert Committee Meeting — New Drug Assessment
+Date: 15 March 2024
+Venue: CDSCO HQ, New Delhi
+
+Chairperson: Dr. R.K. Gupta
+Members Present: Dr. S. Banerjee, Dr. P. Reddy, Dr. A. Krishnan, Dr. N. Sharma
+
+Dr. R.K. Gupta: Good morning everyone. We have three NDA applications for review today. Let us begin with NDA-2024-1143, Molnupiravir-400 by BioVista Therapeutics.
+
+Dr. S. Banerjee: I have reviewed the clinical data. The MOVe-OUT trial shows 30% relative risk reduction, but the confidence interval is wide. The Indian bridging study with 320 patients is adequate.
+
+Dr. P. Reddy: My concern is the hepatotoxicity signal. PRR of 2.3 is notable. I note that a new contraindication for severe hepatic impairment has been added.
+
+It was decided that the drug may be approved with a Phase IV commitment for long-term hepatotoxicity monitoring in the Indian population. The sponsor must submit 6-monthly PSURs instead of annual.
+
+Dr. A. Krishnan: Regarding the manufacturing site — the USFDA inspection report shows no action indicated, which is satisfactory. However, the stability data only covers 24 months. 
+
+Action Item: BioVista must submit 36-month stability data within 6 months of approval.
+
+Dr. N. Sharma: I move to recommend approval with the conditions discussed. The risk-benefit ratio is favourable given the public health emergency context.
+
+Decision: The committee unanimously approved NDA-2024-1143 with the following conditions:
+1. Phase IV hepatotoxicity study (n=2000, 24 months)
+2. 6-monthly PSUR submissions
+3. 36-month stability data submission within 6 months
+4. Contraindication for pregnancy and severe hepatic impairment must be prominently displayed
+
+Next Step: Issue approval letter with conditions. Schedule follow-up review in 6 months.
+
+Dr. R.K. Gupta: Moving to the next application, NDA-2024-1156 for Baricitinib-2mg by ZenPharma Sciences...
+
+[End of excerpt]

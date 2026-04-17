@@ -1,0 +1,128 @@
+[
+  {
+    "app_type": "NDA",
+    "field_name": "cover_letter",
+    "module": "Administrative",
+    "is_required": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "application_form_44",
+    "module": "Administrative",
+    "is_required": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "undertaking",
+    "module": "Administrative",
+    "is_required": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "drug_substance_cmc",
+    "module": "Quality",
+    "is_required": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "drug_product_cmc",
+    "module": "Quality",
+    "is_required": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "non_clinical_pharmacology",
+    "module": "Non-Clinical",
+    "is_required": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "non_clinical_toxicology",
+    "module": "Non-Clinical",
+    "is_required": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "clinical_pharmacology",
+    "module": "Clinical",
+    "is_required": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "clinical_efficacy",
+    "module": "Clinical",
+    "is_required": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "clinical_safety",
+    "module": "Clinical",
+    "is_required": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "phase_iv_protocol",
+    "module": "Clinical",
+    "is_required": true,
+    "severity": "WARNING"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "risk_management_plan",
+    "module": "Clinical",
+    "is_required": true,
+    "severity": "WARNING"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "environmental_assessment",
+    "module": "Other",
+    "is_required": false,
+    "severity": "INFO"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "patent_information",
+    "module": "Other",
+    "is_required": false,
+    "severity": "INFO"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "local_clinical_trial_data",
+    "module": "Clinical",
+    "is_required": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "manufacturing_site_gmp",
+    "module": "Quality",
+    "is_required": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "stability_data",
+    "module": "Quality",
+    "is_required": true,
+    "severity": "CRITICAL"
+  },
+  {
+    "app_type": "NDA",
+    "field_name": "bioequivalence_study",
+    "module": "Clinical",
+    "is_required": false,
+    "severity": "WARNING"
+  }
+]

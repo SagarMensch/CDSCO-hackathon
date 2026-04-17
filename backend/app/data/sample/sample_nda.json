@@ -1,0 +1,40 @@
+{
+  "submission_id": "NDA-2024-1143",
+  "doc_type": "NDA",
+  "drug_name": "Molnupiravir-400",
+  "sponsor": "BioVista Therapeutics",
+  "sections": [
+    {
+      "title": "1. Administrative Information",
+      "content": "Application Type: New Drug Application (NDA)\nSubmission ID: NDA-2024-1143\nDrug Name: Molnupiravir-400\nSponsor: BioVista Therapeutics\nDate of Submission: 15 January 2024\nContact Person: Dr. Kavita Nair\nDesignation: Vice President, Regulatory Affairs"
+    },
+    {
+      "title": "2. Drug Substance",
+      "content": "Generic Name: Molnupiravir\nChemical Name: [(2R,3S,4R,5R)-3,4-dihydroxy-5-[(E)-(hydroxyimino)methyl]oxolan-2-yl]methyl 2-methylpropanoate\nMolecular Formula: C13H19N3O7\nMolecular Weight: 329.31 g/mol\nAppearance: White to off-white crystalline powder\nSolubility: Freely soluble in water and methanol\nStability: Stable at 25°C/60%RH for 24 months\nManufacturing Process: Synthetic route involving 7 steps from ribose starting material\nSpecifications: Assay 98.0-102.0%, Related substances NMT 1.0%, Residual solvents as per ICH Q3C"
+    },
+    {
+      "title": "3. Drug Product",
+      "content": "Dosage Form: Hard gelatin capsule\nStrength: 200 mg\nRoute of Administration: Oral\nExcipients: Microcrystalline cellulose, Croscarmellose sodium, Magnesium stearate, Hypromellose\nContainer Closure: HDPE bottle with child-resistant cap, 40 capsules\nShelf Life: 24 months at 25°C/60%RH\nIn-use Stability: 30 days after first opening"
+    },
+    {
+      "title": "4. Non-Clinical Studies",
+      "content": "4.1 Pharmacodynamics: Molnupiravir is a prodrug of the nucleoside analogue NHC (beta-D-N4-hydroxycytidine). In vitro studies demonstrated antiviral activity against SARS-CoV-2 with EC50 of 0.3-0.6 uM.\n4.2 Pharmacokinetics: Oral bioavailability in rats: 75%. Tmax: 1.5 hours. Half-life: 3.3 hours. No significant drug-drug interactions observed.\n4.3 Toxicology: 28-day repeat dose toxicity in rats at 1000 mg/kg/day showed no significant toxicity. No mutagenic signal in Ames test. However, at supratherapeutic doses (3x clinical dose), mild hepatocellular hypertrophy was noted in 6-month dog study."
+    },
+    {
+      "title": "5. Clinical Efficacy",
+      "content": "5.1 Phase III Trial (MOVe-OUT): Randomized, double-blind, placebo-controlled trial in 1,433 non-hospitalized adults with mild-to-moderate COVID-19.\n- Primary Endpoint: Incidence of hospitalization or death through Day 29\n- Result: 6.8% (molnupiravir) vs 9.7% (placebo), relative risk reduction 30% (95% CI: 1-51%)\n- Subgroup analysis: Greater benefit in patients >60 years and those with comorbidities\n5.2 Phase III Trial (MOVe-IN): Hospitalized patients - did not meet primary endpoint\n5.3 Indian Bridging Study: Conducted at 8 sites across India (n=320). Results consistent with global data."
+    },
+    {
+      "title": "6. Safety",
+      "content": "6.1 Pooled Safety Data (n=2,022): Most common AEs: Diarrhoea (3.1%), Nausea (2.1%), Dizziness (1.4%)\n6.2 Serious Adverse Events: 42 SAEs reported across trials. 3 deaths (all assessed as not drug-related). 12 hospitalizations for worsening COVID-19.\n6.3 Special Populations: Not recommended in pregnancy (Category X based on animal data showing embryofetal toxicity). Not recommended in patients below 18 years.\n6.4 Post-Marketing Surveillance: In US/EU, 847 reports received. Signal detected for hepatotoxicity (PRR=2.3, chi-square=6.1).\n6.5 New Contraindication: Added for patients with severe hepatic impairment (Child-Pugh Class C)."
+    },
+    {
+      "title": "7. Manufacturing",
+      "content": "Manufacturing Site: BioVista Therapeutics, Plot No. 42, Pharma City, Visakhapatnam, India\nGMP Compliance: WHO-GMP certified, USFDA inspected (No action indicated, 2023)\nBatch Size: 500,000 capsules\nQuality Control: In-process controls at 12 stages, 42 quality tests per batch\nStability Studies: ICH Q1A(R2) compliant, ongoing through 36 months"
+    },
+    {
+      "title": "8. Regulatory Status",
+      "content": "8.1 International Approvals: US FDA (EUA, Nov 2020), UK MHRA (Nov 2020), EMA (rolling review)\n8.2 Indian Context: This is the first NDA for molnupiravir in India. CDSCO Subject Expert Committee recommended approval in Dec 2021 under emergency use.\n8.3 Post-Approval Commitments: Phase IV study to assess long-term safety in Indian population (n=2000). Annual PSUR submissions required."
+    }
+  ]
+}
